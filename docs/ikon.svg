@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset=".5" stop-color="#F59E0B"/><stop offset="1" stop-color="#B45309"/></linearGradient>
+<radialGradient id="kilau" cx=".25" cy=".18" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="siluet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3B2410"/><stop offset="1" stop-color="#1F2937"/></linearGradient>
+<clipPath id="c"><rect width="512" height="512" rx="116"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="512" height="512" fill="url(#bg)"/><rect width="512" height="512" fill="url(#kilau)"/>
+<circle cx="440" cy="470" r="150" fill="#fff" opacity=".08"/></g>
+<g transform="translate(12 14)" opacity=".28" fill="#451A03">
+  <path d="M110 470 C110 398 170 360 252 356 C334 360 394 398 394 470 Z"/>
+  <path d="M222 352 C200 330 186 300 184 262 C182 230 190 208 200 198 L316 198 C320 214 322 226 326 236 C334 248 342 258 346 268 C340 274 334 277 327 279 C331 286 330 292 325 297 C337 318 340 346 324 366 C314 380 302 390 286 402 C284 386 276 374 262 368 L240 364 Z"/>
+  <path d="M176 214 C156 168 182 108 254 102 C326 98 360 150 340 212 C306 192 208 192 176 214 Z"/></g>
+<path d="M110 470 C110 398 170 360 252 356 C334 360 394 398 394 470 Z" fill="#FFFBEB"/>
+<path d="M222 352 C200 330 186 300 184 262 C182 230 190 208 200 198 L316 198 C320 214 322 226 326 236 C334 248 342 258 346 268 C340 274 334 277 327 279 C331 286 330 292 325 297 C337 318 340 346 324 366 C314 380 302 390 286 402 C284 386 276 374 262 368 L240 364 Z" fill="url(#siluet)"/>
+<path d="M194 204 C174 246 176 296 192 338 L208 334 C196 294 196 250 210 208 Z" fill="#fff"/>
+<path d="M176 214 C156 168 182 108 254 102 C326 98 360 150 340 212 C306 192 208 192 176 214 Z" fill="#fff"/>
+<g fill="none" stroke="#E7D9BC" stroke-width="10" stroke-linecap="round">
+<path d="M184 192 C222 158 284 136 336 146"/>
+<path d="M196 146 C230 122 276 110 312 114"/></g>
+<path d="M182 206 C222 188 296 188 338 204" fill="none" stroke="#FBBF24" stroke-width="7" stroke-linecap="round"/>
+<path d="M396 66 A34 34 0 1 0 430 112 A27 27 0 1 1 396 66 Z" fill="#FFFBEB"/>
+<path d="M112 92 C115.6 108.4 115.6 108.4 132 112 C115.6 115.6 115.6 115.6 112 132 C108.4 115.6 108.4 115.6 92 112 C108.4 108.4 108.4 108.4 112 92Z" fill="#fff"/>
+<path d="M150 46 C151.8 54.2 151.8 54.2 160 56 C151.8 57.8 151.8 57.8 150 66 C148.2 57.8 148.2 57.8 140 56 C148.2 54.2 148.2 54.2 150 46Z" fill="#FEF3C7"/>
+</svg>
