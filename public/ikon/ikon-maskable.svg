@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDE68A"/><stop offset=".5" stop-color="#F59E0B"/><stop offset="1" stop-color="#B45309"/></linearGradient>
+<radialGradient id="kilau" cx=".25" cy=".18" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<linearGradient id="btg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBBF24"/><stop offset="1" stop-color="#1F2937"/></linearGradient>
+</defs>
+<g><rect width="512" height="512" fill="url(#bg)"/><rect width="512" height="512" fill="url(#kilau)"/>
+<circle cx="440" cy="460" r="150" fill="#fff" opacity=".08"/></g>
+<g transform="translate(51.2 51.2) scale(.8)"><g transform="translate(12 14)" opacity=".3" fill="#451A03">
+  <rect x="116" y="130" width="280" height="270" rx="40"/></g>
+<rect x="116" y="130" width="280" height="270" rx="40" fill="#fff"/>
+<rect x="162" y="262" width="44" height="98" rx="12" fill="url(#btg)"/>
+<rect x="234" y="208" width="44" height="152" rx="12" fill="url(#btg)"/>
+<rect x="306" y="236" width="44" height="124" rx="12" fill="url(#btg)"/>
+<path d="M164 214 L232 168 L280 190 L348 150" fill="none" stroke="#1F2937" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="348" cy="150" r="13" fill="#F59E0B" stroke="#1F2937" stroke-width="8"/>
+<path d="M392 70 C395.96 88.04 395.96 88.04 414 92 C395.96 95.96 395.96 95.96 392 114 C388.04 95.96 388.04 95.96 370 92 C388.04 88.04 388.04 88.04 392 70Z" fill="#fff"/>
+<path d="M112 70 C114.34 80.66 114.34 80.66 125 83 C114.34 85.34 114.34 85.34 112 96 C109.66 85.34 109.66 85.34 99 83 C109.66 80.66 109.66 80.66 112 70Z" fill="#FEF3C7"/>
+<rect x="120" y="420" width="272" height="26" rx="13" fill="#fff" opacity=".9"/>
+</g></svg>

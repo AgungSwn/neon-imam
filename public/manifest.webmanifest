@@ -1,0 +1,50 @@
+{
+  "id": "/",
+  "name": "Dasbor Imam Desa Candi Badut",
+  "short_name": "Dasbor Imam",
+  "description": "Laporan ringkas untuk pimpinan Desa Candi Badut",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "/?sumber=aplikasi",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "theme_color": "#D97706",
+  "background_color": "#FFFBEB",
+  "icons": [
+    {
+      "src": "/ikon/ikon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ikon/ikon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/ikon/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/ikon/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/ikon/ikon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
